@@ -13,13 +13,13 @@ dependencies {
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0")
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
 
-    val ktor = "3.6.2"
+    val ktor = "3.6.3"
     implementation("io.ktor:ktor-client-core:$ktor")
     implementation("io.ktor:ktor-client-cio:$ktor")
     implementation("io.ktor:ktor-client-content-negotiation:$ktor")
     implementation("io.ktor:ktor-serialization-kotlinx-json:$ktor")
 
-    implementation("io.github.cdimascio:dotenv-kotlin:6.5.1")
+    implementation("io.github.cdimascio:dotenv-kotlin:6.6.0")
 
     // A tiny SLF4J backend for Ktor's logging, which avoids logback's logback.xml CVEs.
     implementation("org.slf4j:slf4j-simple:2.0.20")
